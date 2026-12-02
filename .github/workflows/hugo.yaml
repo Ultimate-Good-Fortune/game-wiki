@@ -1,0 +1,11 @@
+name: Build Hugo Site
+on:
+  push:
+    branches: [ main ]
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Clone PaperMod theme
+        run: git clone https://github.com themes/PaperMod --depth=1
