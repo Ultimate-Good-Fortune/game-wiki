@@ -1,0 +1,36 @@
+baseURL: "https://pages.dev"
+languageCode: "zh-tw"
+defaultContentLanguage: "zh-tw"
+title: "我的遊戲攻略與創作小屋"
+theme: "PaperMod"
+
+params:
+  env: production
+  defaultTheme: auto
+  ShowReadingTime: true
+  ShowShareButtons: false
+  ShowPostNavLinks: true
+  ShowBreadCrumbs: true
+  ShowCodeCopyButtons: true
+  ShowToc: true
+  TocOpen: true
+  comments: true
+
+  homeInfoParams:
+    Title: "歡迎來到我的攻略小屋 👋"
+    Content: "這裡收錄各類遊戲心得、新手攻略與資料整理，歡迎在文章下方留言討論！"
+
+menu:
+  main:
+    - identifier: archives
+      name: 所有文章
+      url: /archives/
+      weight: 10
+    - identifier: categories
+      name: 看板分類
+      url: /categories/
+      weight: 20
+    - identifier: tags
+      name: 標籤索引
+      url: /tags/
+      weight: 30
