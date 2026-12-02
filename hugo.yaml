@@ -1,31 +1,18 @@
 baseURL: "https://game-wiki.goldcoin.workers.dev/"
-
 languageCode: "zh-tw"
 defaultContentLanguage: "zh-tw"
-title: "我的遊戲攻略與創作小屋"
-theme: "PaperMod"
+title: "GAME"
+theme: "FixIt"
 
-params:
-  env: production
-  defaultTheme: auto
-  ShowReadingTime: true
-  ShowShareButtons: false
-  ShowPostNavLinks: true
-  ShowBreadCrumbs: true
-  ShowCodeCopyButtons: true
-  ShowToc: true
-  TocOpen: true
-  comments: true
-
-  homeInfoParams:
-    Title: "歡迎來到我的攻略小屋 👋"
-    Content: "這裡收錄各類遊戲心得、新手攻略與資料整理，歡迎在文章下方留言討論！"
+# 啟用功能設定
+enableEmoji: true
+enableGitInfo: false
 
 menu:
   main:
-    - identifier: archives
+    - identifier: posts
       name: 所有文章
-      url: /archives/
+      url: /posts/
       weight: 10
     - identifier: categories
       name: 看板分類
@@ -35,3 +22,39 @@ menu:
       name: 標籤索引
       url: /tags/
       weight: 30
+
+params:
+  version: "0.3.X"
+  defaultTheme: auto
+  # 網站標題與首頁設定
+  header:
+    title:
+      name: "我的攻略小屋"
+    subtitle:
+      name: "遊戲心得・深度攻略・情報整理"
+      typeit: true # 打字機動態特效
+  home:
+    profile:
+      enable: true
+      avatarURL: "/favicon.png" # 首頁頭像（會讀取你上傳的圖示）
+      title: "歡迎來到我的攻略小屋"
+      subtitle: "這裡收錄各類遊戲心得、新手攻略與資料整理，歡迎在文章下方留言討論！"
+      social: false
+    posts:
+      enable: true
+      paginate: 10
+  # 文章頁面設定（目錄、字數、閱讀時間）
+  page:
+    toc:
+      enable: true
+      auto: true
+    code:
+      copy: true
+    lightgallery: true # 開啟圖片點擊放大功能
+  # 站內搜尋功能
+  search:
+    enable: true
+    type: fuse
+
+outputs:
+  home: ["HTML", "RSS", "JSON"] # 讓站內搜尋正常運作
