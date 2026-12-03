@@ -40,7 +40,11 @@ params:
   home:
     profile:
       enable: true
-      avatarURL: "/favicon.png"
+      avatarURL: "  home:
+    profile:
+      enable: true
+      avatarURL: "https://github.com/user-attachments/assets/59c53781-476d-40a7-aca1-243ca001e433"
+"
       title: "歡迎來到我的攻略小屋"
       subtitle: "這裡收錄各類遊戲心得、新手攻略與資料整理，歡迎在文章下方留言討論！"
       social: false
