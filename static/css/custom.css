@@ -1,0 +1,52 @@
+/* 
+   Codex 優化方案：極致極簡首頁佈局 
+   目標：解決文字大小不一與預覽內容過多導致的雜亂感
+*/
+
+/* 1. 針對首頁文章列表的容器進行空間優化 */
+.home-posts-list, .post-list {
+    display: flex;
+    flex-direction: column;
+    gap: 40px; /* 增加文章塊之間的間距，讓內容「呼吸」 */
+    padding: 20px;
+}
+
+/* 2. 標準化文章標題 (Visual Hierarchy) */
+.post-title, .post-card h2, .post-card h3 {
+    font-size: 1.5rem;        /* 統一標題大小 */
+    font-weight: 700;         /* 強調標題字重 */
+    color: #1a1a1a;           /* 純黑，建立第一層次 */
+    margin-bottom: 8px;       /* 與預覽內容保持適當間距 */
+    line-height: 1.3;
+}
+
+/* 3. 極簡預覽內容裁切 (關鍵修正) */
+.post-excerpt, .post-card p {
+    font-size: 0.95rem;       /* 比標題略小，建立第二層次 */
+    color: #666666;           /* 中灰色，讓預覽內容退居二線 */
+    line-height: 1.6;
+    max-width: 600px;         /* 防止預覽內容過寬導致視覺散亂 */
+    
+    /* 強制裁切為 2 行 */
+    display: -webkit-box;
+    -webkit-line-clamp: 2;
+    -webkit-box-orient: vertical;
+    overflow: hidden;
+    text-overflow: ellipsis;
+}
+
+/* 4. 移除多餘的裝飾 */
+.post-card, .post-item {
+    border: none;              /* 去除邊框，靠空間區隔內容 */
+    background: transparent;
+    padding: 0;
+    margin: 0;
+}
+
+/* 5. 網站標題優化 (Site Title) */
+.site-title {
+    font-size: 2rem;
+    font-weight: 800;
+    letter-spacing: -0.02em;  /* 稍微壓縮字距，增加高級感 */
+    margin-bottom: 30px;
+}
