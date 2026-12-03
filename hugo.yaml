@@ -31,7 +31,6 @@ menu:
 params:
   version: "1.0.X"
   defaultTheme: auto
-  custom_css: "/css/custom.css"
   header:
     title:
       name: "我的攻略小屋"
