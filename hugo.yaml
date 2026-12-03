@@ -29,6 +29,8 @@ menu:
       weight: 30
 
 params:
+
+  custom_css: "/css/custom.css"
   version: "1.0.X"
   defaultTheme: auto
   header:
