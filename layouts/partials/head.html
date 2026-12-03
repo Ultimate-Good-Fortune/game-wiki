@@ -1,0 +1,9 @@
+{{/* 這是您的自定義標頭，它將覆蓋主題原本的內容 */}}
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{{ if .IsPage }} {{ .Title }} {{ else }} {{ .Site.Title }} {{ end }}</title>
+
+{{/* 這裡是我們最重要的 CSS 連結 */}}
+<link rel="stylesheet" href="/css/custom.css">
+
+{{/* 如果您需要保留原有的其他功能，請繼續在此處加入其他標籤 */}}
