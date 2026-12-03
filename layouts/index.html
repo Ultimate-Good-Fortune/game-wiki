@@ -1,0 +1,38 @@
+{{/* 這是全新的極致極簡首頁佈局 */}}
+<!DOCTYPE html>
+<html lang="zh-tw">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>{{ .Site.Title }}</title>
+    <!-- 這裡連結到我們接下來要建立的 CSS 檔案 -->
+    <link rel="stylesheet" href="/css/home_minimal.css">
+</head>
+<body class="minimal-home">
+    <header class="site-header">
+        <h1 class="site-title">{{ .Site.Title }}</h1>
+        <p class="site-subtitle">{{ .Site.Params.header.subtitle.name }}</p>
+    </header>
+
+    <main class="content-container">
+        <section class="welcome-section">
+            <h2>歡迎來到我的攻略小屋</h2>
+            <p>這裡收錄各類遊戲心得、新手攻略與資料整理，歡迎在文章下方留言討論！</p>
+        </section>
+
+        <section class="posts-grid">
+            {{ range .Pages }}
+            <article class="post-card">
+                <h2 class="post-title"><a href="{{ .Permalink }}">{{ .Title }}</a></h2>
+                <p class="post-excerpt">
+                    {{ .Summary | truncate 80 }}...
+                </p>
+                <div class="post-meta">
+                    <span>發佈於 {{ .Date.Format "2006-01-02" }}</span>
+                </div>
+            </article>
+            {{ end }}
+        </section>
+    </main>
+</body>
+</html>
